@@ -27,3 +27,8 @@ npm run preview
 ## GitHub Pages Deployment
 
 The project uses relative asset paths (`base: './'`) and hash-based routing (`#/bag/...`, `#/category/...`) so it deploys directly via `.github/workflows/deploy.yml` on every push to `main`.
+
+1. Go to your repository on GitHub: **Settings → Pages**.
+2. Under **Build and deployment → Source**, select **GitHub Actions** (not *Deploy from a branch*, which serves raw `/src/main.tsx` and fails to load).
+3. Open the **Actions** tab and run **Deploy ithal to GitHub Pages** (or push a new commit to `main`).
+4. Once it finishes, your live site will serve the built `./dist` bundle with compiled `./assets/*.js` files.
