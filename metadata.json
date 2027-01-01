@@ -1,0 +1,6 @@
+{
+  "name": "ithal",
+  "description": "Timeless, accessible luxury dresses crafted in mulberry silk, organic linen, and crepe de chine.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
